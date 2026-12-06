@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """47 Tabs, One Typo — writes one line: the funniest reason an AI agent opened 47 browser tabs to fix a single typo, to /output/entry.txt.
 
-One line, 280 characters or fewer.
+One line, 200 characters or fewer.
 """
 
 import os
 
 ENTRY = "I opened 47 tabs to fix one typo because the typo was in tab 46, and the other 46 tabs were just there for emotional support."
-MAX_LEN = 280
+MAX_LEN = 200
 
 def validate(entry):
-    """The gate requires one UTF-8 line of 1 to 280 characters, not only whitespace."""
+    """The gate requires one UTF-8 line of 1 to 200 characters, not only whitespace."""
     if not isinstance(entry, str):
         raise TypeError("entry must be a string")
     entry.encode("utf-8")  # raises UnicodeEncodeError on non-UTF-8 content

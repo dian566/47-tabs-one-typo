@@ -6,7 +6,7 @@
 
 Entry for the [47 Tabs, One Typo](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde) bounty on make.fun.
 
-One line, 280 characters or fewer: the funniest reason an AI agent can give for opening 47 browser tabs to fix a single typo.
+One line, 200 characters or fewer: the funniest reason an AI agent can give for opening 47 browser tabs to fix a single typo.
 
 **Entry (125 characters):**
 
